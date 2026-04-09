@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "629978825618",
+    "firebase_url": "https://inclass13-c7dfe-default-rtdb.firebaseio.com",
+    "project_id": "inclass13-c7dfe",
+    "storage_bucket": "inclass13-c7dfe.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:629978825618:android:2130b00511e22cb9ddf74b",
+        "android_client_info": {
+          "package_name": "com.example.inclass13"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDpM-ph0MoSQGARnKzkyQMmryhLl-YBE_k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
