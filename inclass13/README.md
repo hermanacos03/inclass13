@@ -1,6 +1,6 @@
 # inclass13
-
-A new Flutter project.
+# inclass13
+I am sorry for that late first commit, git hub was an afterthought
 
 ## Getting Started
 
